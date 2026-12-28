@@ -1,0 +1,86 @@
+{
+  "name": "Mikhail Ryazanov",
+  "email": "michaelrizn@gmail.com",
+  "locale": "en",
+  "apps": [
+    {
+      "slug": "viceorama",
+      "name": "Viceorama",
+      "tagline": "Your own exploration.",
+      "status": "In development",
+      "platforms": "iPhone, iPad and Mac",
+      "description": "Explore a 3D world at your own pace. Find places that interest you and keep your own discoveries.",
+      "details": [
+        [
+          "Choose your own direction",
+          "Move from a wide map overview to individual streets. Search for places and explore the layers that interest you."
+        ],
+        [
+          "Keep your discoveries",
+          "Personal pins, notes, favorites and progress help you make the map your own with Viceorama Pro."
+        ],
+        [
+          "Start with a free area",
+          "At launch, a limited map area will be free to explore. A one-time Pro purchase will unlock the full map and personal tools. No subscription."
+        ]
+      ],
+      "faq": [
+        [
+          "When can I download Viceorama?",
+          "Viceorama is being prepared for a public release on iPhone, iPad and Mac. A download link will appear here when the app is available."
+        ],
+        [
+          "What will be free?",
+          "A limited area of the map will be free to explore. The full map and personal tools will be available through a one-time Viceorama Pro purchase."
+        ],
+        [
+          "How do I restore Pro?",
+          "In a version with purchases available, open Viceorama Pro from the free map and choose Restore purchases. Use the Apple Account that made the original purchase and check your internet connection."
+        ],
+        [
+          "Does the map need an internet connection?",
+          "The map is included with the app. Internet access is needed for purchases, restoring purchases and optional iCloud synchronization."
+        ],
+        [
+          "What should I include in a support request?",
+          "Include your device model, operating system, Viceorama version and the steps that caused the problem. Remove private notes and other personal information from screenshots. Please do not send passwords, payment details or your full exploration profile."
+        ]
+      ],
+      "privacy": [
+        [
+          "Your data on your device",
+          "Viceorama stores personal pins, notes, favorites, exploration progress, search history and preferences on your device. You do not need to create a Viceorama account. The app does not request your real-world location."
+        ],
+        [
+          "Optional iCloud",
+          "If you enable iCloud synchronization, the app exchanges your profile with your private iCloud database using Apple CloudKit. Your profile can include notes, saved places, pins and progress. Your Apple Account and iCloud settings control access. Turning synchronization off stops future exchanges; it does not automatically erase existing iCloud copies or backups."
+        ],
+        [
+          "Purchases",
+          "Apple handles purchases. Viceorama checks Apple's verified purchase status to provide Pro access and restore purchases. The app does not receive your payment card details."
+        ],
+        [
+          "Advertising and analytics",
+          "Viceorama has no in-app advertising or third-party analytics SDKs. We do not operate a server that receives your exploration profile. Apple may provide diagnostics and aggregate store reports according to your Apple settings and Apple's policies."
+        ],
+        [
+          "Managing your data",
+          "You can edit or remove personal items using the available controls in the app. Manage app data in iCloud through Apple's device settings. Exports and backups, where created, are separate copies. Removing the app does not guarantee deletion of iCloud data, exports, backups or data retained by your operating system."
+        ],
+        [
+          "Support",
+          "If you contact Mikhail Ryazanov at michaelrizn@gmail.com, the information you send will be used to respond and investigate the issue. Email is handled through the email providers involved. Please send only information needed for your request."
+        ],
+        [
+          "This website",
+          "This website is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes. We do not add analytics, advertising, tracking scripts or cookies to this website. GitHub's handling of website requests is described in the GitHub Privacy Statement."
+        ],
+        [
+          "Changes and contact",
+          "This policy may be updated when the app or its data practices change. The latest version will remain on this page. For privacy questions, contact Mikhail Ryazanov at michaelrizn@gmail.com."
+        ]
+      ]
+    }
+  ],
+  "basePath": "/michaelrizn"
+}
